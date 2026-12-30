@@ -1,0 +1,5 @@
+version 2
+model.bin 697628 28e8a3ca
+tokenizer.bin 4618 7a4e2905
+kb.txt 13921 6aff99ed
+games.txt 78754 d2dc5c5d
