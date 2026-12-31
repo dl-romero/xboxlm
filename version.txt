@@ -1,5 +1,5 @@
-version 2
-model.bin 697628 28e8a3ca
-tokenizer.bin 4618 7a4e2905
-kb.txt 13921 6aff99ed
-games.txt 78754 d2dc5c5d
+version 1 Merced
+model.bin 697628 da2feccc
+tokenizer.bin 4500 9101b40a
+kb.txt 80548 7afffd35
+games.txt 441089 01d855c9
