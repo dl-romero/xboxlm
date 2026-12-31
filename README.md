@@ -64,7 +64,7 @@ updates. It reports that Merced (0.01) is already installed. Updates are read fr
 | Version | Name | Status |
 |---|---|---|
 | 0.01 | Merced | released, built into the app |
-| 0.02 | San Diego | withdrawn |
+| 0.02 | San Diego | name reserved |
 | 0.03 | El Cajon | name reserved |
 | 0.04 | Portland | name reserved |
 

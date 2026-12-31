@@ -21,8 +21,3 @@ The first version, built into XBOX AI.
   before tuning on it got 35 of 40.
 - Some answers are weak even when the topic is right.
 - Speed has been measured in an emulator, not on real hardware.
-
-## Withdrawn
-
-### San Diego (0.02), 2026-12-30
-An early build published to test updating from the console. Its release was removed; Merced replaces it.
